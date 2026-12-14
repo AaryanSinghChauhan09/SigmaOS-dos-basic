@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dos-basic
 - **Description:** SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
-- **Implementation:** Rust crate — 1 source file(s), ~128 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~151 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
+- **Last commit:** chore: add standard SigmaOS files to SigmaOS-dos-basic (2026-12-11)
 - **Working tree:** clean
 
 ## Connection status
