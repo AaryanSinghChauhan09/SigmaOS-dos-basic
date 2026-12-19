@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dos-basic-maintenance
-description: Maintain SigmaOS-dos-basic (system): SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
+description: "Maintain SigmaOS-dos-basic (system): SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem"
 ---
 
 # SigmaOS-dos-basic Maintenance & Parity Skill
