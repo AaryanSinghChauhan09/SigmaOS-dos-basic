@@ -3,7 +3,7 @@ name = "sigmaos_dos_basic"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS dos-basic component"
+description = "SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem"
 
 [lib]
 name = "sigmaos_dos_basic"
