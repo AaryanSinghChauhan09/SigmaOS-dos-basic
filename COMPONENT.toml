@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-dos-basic"
 description = "SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem"
+language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 4
