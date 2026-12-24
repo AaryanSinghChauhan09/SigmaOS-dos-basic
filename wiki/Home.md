@@ -1,10 +1,10 @@
 # SigmaOS-dos-basic
 
-SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
+DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
 
 ## Overview
 
-`SigmaOS-dos-basic` — SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem. It follows the fleet-wide
+`SigmaOS-dos-basic` — DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

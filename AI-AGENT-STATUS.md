@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-dos-basic
-- **Description:** SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
+- **Description:** DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
 - **Implementation:** Rust — 2 source file(s), ~184 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1

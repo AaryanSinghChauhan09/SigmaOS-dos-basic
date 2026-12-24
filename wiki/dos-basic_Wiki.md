@@ -1,6 +1,6 @@
 # SigmaOS-dos-basic Component Wiki
 
-SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
+DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
 
 ## Component contract
 

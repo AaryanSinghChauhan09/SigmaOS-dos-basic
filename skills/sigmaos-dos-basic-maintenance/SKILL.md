@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-dos-basic` code, tests, manifests, or
 |-------|-------|
 | **Name** | `SigmaOS-dos-basic` |
 | **Kebab** | `dos-basic` |
-| **Description** | SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem |
+| **Description** | DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

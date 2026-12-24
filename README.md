@@ -1,6 +1,6 @@
 # SigmaOS-dos-basic
 
-- **Description:** SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
+- **Description:** DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~184 non-empty LOC
 - **Tests:** inline/unit tests detected
